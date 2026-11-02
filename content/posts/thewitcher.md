@@ -5,7 +5,7 @@ draft: false
 tags:
 - 游戏
 - Games
-- '#witcher'
+- witcher
 categories:
 - 一些小创作
 aliases:
