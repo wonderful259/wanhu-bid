@@ -16,7 +16,7 @@ categories:
 
 ## 一、作者生平：五十多岁开始出版长篇的高产作家
 
-![Sheri S. Tepper 作者肖像](https://www.blackgate.com/wp-content/uploads/2016/10/Sheri-S-Tepper.jpg)
+![Sheri S. Tepper 作者肖像](/images/sheri-s-tepper/Sheri-S-Tepper.jpg)
 
 *图片来源：[Black Gate 的作者纪念文章](https://www.blackgate.com/2016/10/25/sheri-s-tepper-july-16-1929-october-22-2016/)。*
 
@@ -63,7 +63,7 @@ Sheri Stewart Tepper，1929年7月16日出生于美国科罗拉多州，2016年1
 
 ### 1. Grass（1989）
 
-![Grass 英文版封面](https://images.penguinrandomhouse.com/cover/9780553762464)
+![Grass 英文版封面](/images/sheri-s-tepper/9780553762464.jpg)
 
 **异星生态、贵族社会、宗教政治、文明悬疑。**
 
@@ -99,7 +99,7 @@ Grass 的地表覆盖着无边无际的草原，不同种类的草形成了复�
 
 ### 2. Raising the Stones（1990）
 
-![Raising the Stones 英文版封面](https://covers.openlibrary.org/b/isbn/9780385415101-L.jpg)
+![Raising the Stones 英文版封面](/images/sheri-s-tepper/9780385415101-L.jpg)
 
 **殖民社会、异星生命、宗教演化、集体意识。**
 
@@ -117,7 +117,7 @@ Grass 的地表覆盖着无边无际的草原，不同种类的草形成了复�
 
 ### 3. Sideshow（1992）
 
-![Sideshow 英文版封面](https://images.penguinrandomhouse.com/cover/9780553762891)
+![Sideshow 英文版封面](/images/sheri-s-tepper/9780553762891.jpg)
 
 **行星社会实验、文化多元主义、自由意志。**
 
@@ -137,7 +137,7 @@ Elsewhere 是一颗特殊的行星。它被划分为许多地区，每个地区�
 
 ## 三、The True Game：九卷本科学奇幻史诗
 
-![The True Game，Peter 三部曲合订本](https://images.penguinrandomhouse.com/cover/9780441003310)
+![The True Game，Peter 三部曲合订本](/images/sheri-s-tepper/9780441003310.jpg)
 
 如果说 Arbai 三部曲代表了泰珀成熟时期的生态科幻，那么 True Game 系列则代表了她最早期、最具有传统冒险文学色彩的创作。整个系列由三个三部曲组成，共九部长篇，集中出版于1983年至1986年。
 
@@ -169,7 +169,7 @@ Elsewhere 是一颗特殊的行星。它被划分为许多地区，每个地区�
 
 ### Mavin 三部曲：变形者的冒险
 
-![The Chronicles of Mavin Manyshaped 合订本](https://covers.openlibrary.org/b/isbn/9780552128346-L.jpg)
+![The Chronicles of Mavin Manyshaped 合订本](/images/sheri-s-tepper/9780552128346-L.jpg)
 
 | 顺序 | 书名 | 年份 |
 |---|---|---:|
@@ -211,7 +211,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 1. A Plague of Angels（1993）
 
-![A Plague of Angels 英文版封面](https://images.penguinrandomhouse.com/cover/9780307573773)
+![A Plague of Angels 英文版封面](/images/sheri-s-tepper/9780307573773.jpg)
 
 故事发生在遥远未来的地球。曾经的技术文明已经衰落，世界上存在奇异生物、神话人物、古老机器和不同形式的人类社会。
 
@@ -221,7 +221,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 2. The Waters Rising（2010）
 
-![The Waters Rising 英文版封面](https://covers.openlibrary.org/b/isbn/9780061958878-L.jpg)
+![The Waters Rising 英文版封面](/images/sheri-s-tepper/9780061958878-L.jpg)
 
 世界的海平面不断上升，陆地逐渐被淹没。主人公 Xulai 是一名年轻女孩，她承担着与一位贵族女性死亡有关的神秘使命。
 
@@ -231,7 +231,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 3. Fish Tails（2014）
 
-![Fish Tails 英文版封面](https://covers.openlibrary.org/b/isbn/9780062304582-L.jpg)
+![Fish Tails 英文版封面](/images/sheri-s-tepper/9780062304582-L.jpg)
 
 这一部继续讨论不断上涨的海水以及人类对新的环境的适应，将故事扩展为跨越不同世界和文明的旅行。
 
@@ -245,7 +245,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 1. The Gate to Women's Country（1988）
 
-![The Gate to Women's Country 英文版封面](https://images.penguinrandomhouse.com/cover/9780307573445)
+![The Gate to Women's Country 英文版封面](/images/sheri-s-tepper/9780307573445.jpg)
 
 **末世社会、女性主义、军事制度、生物伦理。**
 
@@ -265,7 +265,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 2. Beauty（1991）
 
-![Beauty 英文版封面](https://images.penguinrandomhouse.com/cover/9780385419406)
+![Beauty 英文版封面](/images/sheri-s-tepper/9780385419406.jpg)
 
 **童话重构、时间旅行、生态末世、文学奇幻。**
 
@@ -283,7 +283,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 3. The Family Tree（1997）
 
-![The Family Tree 英文版封面](https://www.orionbooks.co.uk/wp-content/uploads/2018/07/hbg-title-the-family-tree-8.jpg)
+![The Family Tree 英文版封面](/images/sheri-s-tepper/hbg-title-the-family-tree-8.jpg)
 
 **生态科幻、谋杀调查、双线叙事、科学奇幻。**
 
@@ -299,7 +299,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 4. After Long Silence（1987）
 
-![After Long Silence 英文版封面](https://covers.openlibrary.org/b/isbn/0553269445-L.jpg)
+![After Long Silence 英文版封面](/images/sheri-s-tepper/0553269445-L.jpg)
 
 **异星探索、声学、非人类智慧、文明接触。**
 
@@ -313,7 +313,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 5. Six Moon Dance（1998）
 
-![Six Moon Dance 英文版封面](https://covers.openlibrary.org/b/isbn/9780380974795-L.jpg)
+![Six Moon Dance 英文版封面](/images/sheri-s-tepper/9780380974795-L.jpg)
 
 **行星文明、性别制度、人工智能、异星人类学。**
 
@@ -327,7 +327,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 6. Singer from the Sea（1999）
 
-![Singer from the Sea 英文版封面](https://covers.openlibrary.org/b/isbn/9780380974801-L.jpg)
+![Singer from the Sea 英文版封面](/images/sheri-s-tepper/9780380974801-L.jpg)
 
 **行星贵族社会、海洋生态、宫廷阴谋、女性成长。**
 
@@ -341,7 +341,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 7. The Fresco（2000）
 
-![The Fresco 英文版封面](https://covers.openlibrary.org/b/isbn/0380978792-L.jpg)
+![The Fresco 英文版封面](/images/sheri-s-tepper/0380978792-L.jpg)
 
 **第一类接触、外星外交、政治讽刺。**
 
@@ -355,7 +355,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### 8. The Margarets（2007）
 
-![The Margarets 英文版封面](https://www.orionbooks.co.uk/wp-content/uploads/2018/07/hbg-title-the-margarets-2-13.jpg)
+![The Margarets 英文版封面](/images/sheri-s-tepper/hbg-title-the-margarets-2-13.jpg)
 
 **多重人生、星际文明、人口危机、身份分化。**
 
@@ -373,7 +373,7 @@ Mavin 是 Peter 的母亲，也是一名拥有变形能力的女性。这个三�
 
 ### The Awakeners（1987）
 
-![The Awakeners 合订本封面](https://covers.openlibrary.org/b/isbn/9780312890223-L.jpg)
+![The Awakeners 合订本封面](/images/sheri-s-tepper/9780312890223-L.jpg)
 
 由 Northshore 和 Southshore 两卷组成，后来合订出版。
 

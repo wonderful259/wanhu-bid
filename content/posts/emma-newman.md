@@ -14,7 +14,7 @@ categories:
 
 ## 一、作者生平与创作
 
-![Emma Newman，2024 年作者肖像](https://enewman.co.uk/content/images/2024/07/ENewman_2024_headshot.jpg)
+![Emma Newman，2024 年作者肖像](/images/emma-newman/ENewman_2024_headshot.jpg)
 
 *图片来源：[作者官网，2024 年更新的肖像](https://enewman.co.uk/this-was-long-overdue/)。*
 
@@ -51,7 +51,7 @@ Planetfall 在科幻语境中是登陆一颗行星的意思，类似 landfall，
 
 ### 1. Planetfall（2015）
 
-![Planetfall 英文版封面](https://images.penguinrandomhouse.com/cover/9780425282397)
+![Planetfall 英文版封面](/images/emma-newman/9780425282397.jpg)
 
 **异星殖民、宗教信仰、心理悬疑。**
 
@@ -75,7 +75,7 @@ Planetfall 在科幻语境中是登陆一颗行星的意思，类似 landfall，
 
 ### 2. After Atlas（2016）
 
-![After Atlas 英文版封面](https://images.penguinrandomhouse.com/cover/9780425282403)
+![After Atlas 英文版封面](/images/emma-newman/9780425282403.jpg)
 
 **赛博朋克、刑侦推理、企业反乌托邦。**
 
@@ -103,7 +103,7 @@ Planetfall 在科幻语境中是登陆一颗行星的意思，类似 landfall，
 
 ### 3. Before Mars（2018）
 
-![Before Mars 英文版封面](https://images.penguinrandomhouse.com/cover/9780399587320)
+![Before Mars 英文版封面](/images/emma-newman/9780399587320.jpg)
 
 **火星基地、密闭空间悬疑、不可靠叙事。**
 
@@ -125,7 +125,7 @@ Anna Kubrin 是一名地质学家，同时也是一名艺术家。她受聘前�
 
 ### 4. Atlas Alone（2019）
 
-![Atlas Alone 英文版封面](https://images.penguinrandomhouse.com/cover/9780399587344)
+![Atlas Alone 英文版封面](/images/emma-newman/9780399587344.jpg)
 
 **星际飞船、沉浸式游戏、复仇惊悚。**
 
@@ -141,7 +141,7 @@ Anna Kubrin 是一名地质学家，同时也是一名艺术家。她受聘前�
 
 ### 5. Before, After, Alone（2023）
 
-![Before, After, Alone 电子书封面](https://enewman.co.uk/content/images/size/w1200/2024/06/before-after-alone-ebook-cover.png)
+![Before, After, Alone 电子书封面](/images/emma-newman/before-after-alone-ebook-cover.jpg)
 
 这部短篇集收录十篇发生在四部长篇之前、期间及之后的故事。
 
@@ -153,11 +153,11 @@ Anna Kubrin 是一名地质学家，同时也是一名艺术家。她受聘前�
 
 ## 三、Split Worlds 系列：都市奇幻与妖精政治
 
-![Between Two Thorns](https://covers.openlibrary.org/b/isbn/1682303764-L.jpg)
-![Any Other Name](https://covers.openlibrary.org/b/isbn/9780857663221-L.jpg)
-![All Is Fair](https://covers.openlibrary.org/b/isbn/9781682303788-L.jpg)
-![A Little Knowledge](https://covers.openlibrary.org/b/isbn/9781682302910-L.jpg)
-![All Good Things](https://covers.openlibrary.org/b/isbn/9781682306161-L.jpg)
+![Between Two Thorns](/images/emma-newman/1682303764-L.jpg)
+![Any Other Name](/images/emma-newman/9780857663221-L.jpg)
+![All Is Fair](/images/emma-newman/9781682303788-L.jpg)
+![A Little Knowledge](/images/emma-newman/9781682302910-L.jpg)
+![All Good Things](/images/emma-newman/9781682306161-L.jpg)
 
 这是纽曼在写作 Planetfall 之前建立起来的主要系列，五部长篇已经完结，与 Planetfall 不同，它们应按顺序阅读。
 
@@ -185,8 +185,8 @@ Anna Kubrin 是一名地质学家，同时也是一名艺术家。她受聘前�
 
 ## 四、Industrial Magic：由魔法驱动的工业革命
 
-![Brother's Ruin](https://covers.openlibrary.org/b/isbn/9780765393968-L.jpg)
-![Weaver's Lament](https://covers.openlibrary.org/b/isbn/9780765394118-L.jpg)
+![Brother's Ruin](/images/emma-newman/9780765393968-L.jpg)
+![Weaver's Lament](/images/emma-newman/9780765394118-L.jpg)
 
 - Brother's Ruin（2017）
 - Weaver's Lament（2017）
@@ -207,7 +207,7 @@ Anna Kubrin 是一名地质学家，同时也是一名艺术家。她受聘前�
 
 ## 五、The Vampires of Dumas：历史奇幻、海盗与吸血鬼
 
-![The Vengeance 英文版封面](https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781837861644/the-vengeance-9781837861644_hr.jpg)
+![The Vengeance 英文版封面](/images/emma-newman/the-vengeance-9781837861644_hr.jpg)
 
 《The Vengeance》（2025）是纽曼这一新系列的第一部。
 
